@@ -1,0 +1,3 @@
+Download the "Motion Replicator" plugin from the Unreal Engine Marketplace and enable it in your project!
+
+If you downloaded the plugin from GitHub, add it to the Plugins folder inside your project ("YourProject/Plugins/MotionReplicator")                                                                                                                                                                                                                                                                                                                                                                                                                                                         

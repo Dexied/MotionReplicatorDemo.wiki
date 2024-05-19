@@ -1,7 +1,7 @@
 So now I'm going to talk about MotionReplicator's features!
 
 
-For example you want the server to teleport your player to another location. After you change the location/rotation/size/linear velocity/angular velocity **on the server side**, you must call the **PushServerMotionToClient** function. 
+For example you want the server to teleport your player to another location. After you change the location/rotation/size/linear velocity/angular velocity **on the server side**, you must call the **PushServerMotionToClient** function. **Deprecated in version 5.3 and higher! Use the RequestTeleport function instead!**
 
 ![image](https://github.com/Dexied/MotionReplicatorDemo/assets/33525453/2e69c376-0dd7-4c29-9ee0-487aacfaf58e)
 

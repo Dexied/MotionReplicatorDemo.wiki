@@ -31,5 +31,6 @@ Here is an example of how a client player can push objects that the server owns:
 ![image](https://github.com/user-attachments/assets/90328d50-a856-4558-b7b4-c3b49907292f)
 
 
+Also the plugin has been optimized and other issues have been fixed!
 
 ***

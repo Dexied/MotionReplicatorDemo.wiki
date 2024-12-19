@@ -2,7 +2,7 @@
 
 Added async physics support! 
 
-It is now possible to apply different values in a async physics tick:
+It is now possible to apply different values in a async physics tick! It can be used only if bTickPhysicAsync in Project Settings Enabled! Usually used for simulated physics actors!
 
 ![image](https://github.com/user-attachments/assets/420bafc9-f724-455f-9d52-6a816939aebc)
 

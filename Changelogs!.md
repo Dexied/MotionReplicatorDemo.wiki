@@ -23,9 +23,12 @@ When you change controllers in Pawn/Character, replication is now re-enabled wit
 
 ***
 
-![image](https://github.com/user-attachments/assets/1cf1f4a1-8771-4d93-8dfe-624e8d4cc1ff)
+The problem with pushing physical objects is still there, but I found a small solution to help you out! 
+Here is an example of how a client player can push objects that the server owns:
 
-![image](https://github.com/user-attachments/assets/68781e13-64ac-4302-bd0c-6393f0663870)
+![image](https://github.com/user-attachments/assets/9bb4e533-b2b1-417e-9d39-62a76c0e0a8b)
+
+![image](https://github.com/user-attachments/assets/90328d50-a856-4558-b7b4-c3b49907292f)
 
 
 

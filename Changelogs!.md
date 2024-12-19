@@ -1,4 +1,4 @@
-# Changelog 19.12.2024:
+# Changelog 19.12.2024
 
 Added async physics support! 
 

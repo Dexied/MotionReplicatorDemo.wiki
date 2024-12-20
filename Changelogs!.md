@@ -1,3 +1,21 @@
+# Changelog 20.12.2024
+
+* Added ability to select axes for replication!
+
+![image](https://github.com/user-attachments/assets/ccfcad4a-0314-4057-84b2-ec6ec89bf7e2)
+
+* If you disable all axes, replication will be turned off
+
+![image](https://github.com/user-attachments/assets/1e32fae6-a8ae-43f2-a0d9-093301975225)
+
+* Added description of some settings!
+
+![image](https://github.com/user-attachments/assets/fe397099-b67b-41f0-bfe1-30ffe0a1b4f1)
+
+
+***
+***
+
 # Changelog 19.12.2024
 
 Added async physics support! 
